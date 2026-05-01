@@ -1,0 +1,18 @@
+[
+  { "name": "JavaScript", "category": "frontend", "proficiency": 5, "years": 6 },
+  { "name": "TypeScript", "category": "frontend", "proficiency": 4, "years": 4 },
+  { "name": "React", "category": "frontend", "proficiency": 5, "years": 5 },
+  { "name": "CSS/HTML", "category": "frontend", "proficiency": 5, "years": 6 },
+  { "name": "Vite", "category": "frontend", "proficiency": 4, "years": 3 },
+  { "name": "Node.js", "category": "backend", "proficiency": 5, "years": 6 },
+  { "name": "Express", "category": "backend", "proficiency": 5, "years": 5 },
+  { "name": "Fastify", "category": "backend", "proficiency": 4, "years": 3 },
+  { "name": "SQLite", "category": "backend", "proficiency": 4, "years": 4 },
+  { "name": "PostgreSQL", "category": "backend", "proficiency": 3, "years": 2 },
+  { "name": "REST APIs", "category": "backend", "proficiency": 5, "years": 5 },
+  { "name": "Docker", "category": "devops", "proficiency": 4, "years": 3 },
+  { "name": "CI/CD", "category": "devops", "proficiency": 4, "years": 3 },
+  { "name": "Git", "category": "devops", "proficiency": 5, "years": 6 },
+  { "name": "Linux", "category": "devops", "proficiency": 3, "years": 3 },
+  { "name": "Nginx", "category": "devops", "proficiency": 3, "years": 2 }
+]

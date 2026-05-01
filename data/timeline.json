@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "type": "work",
+    "title": "Senior Full Stack Developer",
+    "company": "Tech Corp",
+    "location": "Remote",
+    "start_date": "2023-01",
+    "end_date": null,
+    "description": "Lead development of microservices architecture. Built CI/CD pipelines reducing deployment time by 60%. Mentored junior developers.",
+    "technologies": ["Node.js", "React", "Docker", "AWS"]
+  },
+  {
+    "id": "2",
+    "type": "work",
+    "title": "Full Stack Developer",
+    "company": "StartupXYZ",
+    "location": "New York, NY",
+    "start_date": "2021-03",
+    "end_date": "2022-12",
+    "description": "Built customer-facing dashboard with React and Node.js. Implemented real-time features using WebSockets.",
+    "technologies": ["React", "Express", "PostgreSQL", "Redis"]
+  },
+  {
+    "id": "3",
+    "type": "work",
+    "title": "Junior Developer",
+    "company": "WebAgency Inc",
+    "location": "Austin, TX",
+    "start_date": "2019-06",
+    "end_date": "2021-02",
+    "description": "Developed and maintained client websites. Built internal tools for project management. Contributed to open source.",
+    "technologies": ["JavaScript", "PHP", "MySQL", "WordPress"]
+  },
+  {
+    "id": "4",
+    "type": "education",
+    "title": "B.S. Computer Science",
+    "company": "State University",
+    "location": "United States",
+    "start_date": "2015-09",
+    "end_date": "2019-05",
+    "description": "Focus on software engineering and web technologies.",
+    "technologies": []
+  }
+]

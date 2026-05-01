@@ -1,0 +1,13 @@
+{
+  "name": "Tyler Hatch",
+  "role": "Full Stack Developer",
+  "tagline": "Building robust web applications with modern JavaScript",
+  "bio": "Full stack developer passionate about creating clean, performant web applications. Experienced in Node.js, React, and cloud infrastructure with a focus on developer experience and CI/CD pipelines.",
+  "location": "United States",
+  "avatar_url": "https://github.com/THatch26.png",
+  "links": {
+    "github": "https://github.com/THatch26",
+    "linkedin": "https://linkedin.com/in/tylerhatch",
+    "email": "tyler@example.com"
+  }
+}

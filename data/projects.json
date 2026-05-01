@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "env-diff",
+    "name": "env-diff",
+    "description": "CLI tool that compares two .env files and reports differences with colored terminal output",
+    "tech": ["Node.js", "Commander.js", "Chalk"],
+    "repo_url": "https://github.com/THatch26/env-diff",
+    "featured": true
+  },
+  {
+    "slug": "task-api",
+    "name": "task-api",
+    "description": "Production-ready task management REST API with auto-generated OpenAPI documentation",
+    "tech": ["Fastify", "SQLite", "Zod", "Pino"],
+    "repo_url": "https://github.com/THatch26/task-api",
+    "featured": true
+  },
+  {
+    "slug": "live-cursors",
+    "name": "live-cursors",
+    "description": "Real-time collaborative cursor tracker using WebSockets and vanilla JavaScript",
+    "tech": ["WebSocket", "Node.js", "Vanilla JS", "SVG"],
+    "repo_url": "https://github.com/THatch26/live-cursors",
+    "featured": true
+  },
+  {
+    "slug": "finance-tracker",
+    "name": "finance-tracker",
+    "description": "Full-stack personal finance tracker with React frontend, Express API, and JWT authentication",
+    "tech": ["React", "Express", "SQLite", "JWT"],
+    "repo_url": "https://github.com/THatch26/finance-tracker",
+    "featured": true
+  }
+]
