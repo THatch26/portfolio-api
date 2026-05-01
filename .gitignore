@@ -3,4 +3,5 @@ dist
 .env
 *.log
 coverage
-data/contacts.db
+data/*.db
+data/*.db-*
