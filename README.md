@@ -2,7 +2,19 @@
 
 Backend API server for my personal portfolio. Built with Fastify, SQLite, and Zod.
 
-## Quick Start
+## One-Command Setup (Full Stack)
+
+```bash
+git clone https://github.com/THatch26/portfolio-api.git
+git clone https://github.com/THatch26/portfolio.git ../portfolio
+cd portfolio-api
+cp .env.example .env
+make up
+```
+
+Open `http://localhost:3000` — frontend on `:3000`, API on `:3001`, Swagger docs at `:3001/docs`.
+
+## Quick Start (API only)
 
 ```bash
 cp .env.example .env
@@ -11,6 +23,16 @@ npm run dev
 ```
 
 API runs on `http://localhost:3001`. Open `http://localhost:3001/docs` for Swagger UI.
+
+## Makefile Commands
+
+| Command       | Description                                |
+|---------------|--------------------------------------------|
+| `make up`     | `docker compose up --build`                |
+| `make down`   | `docker compose down`                      |
+| `make logs`   | `docker compose logs -f`                   |
+| `make dev`    | Start both API and frontend in dev mode    |
+| `make test`   | Run tests across all 5 repos               |
 
 ## Endpoints
 
